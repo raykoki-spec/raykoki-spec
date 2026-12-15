@@ -1,10 +1,12 @@
-## Ray Koki.
+## Ray Koki | Data analyst
 
 ## What I build
 
-- **Command- Line tools** in Python that automates repetitive tasks
-- **Web and API integrations** using JavaScript, Streamlit and HTML
-- **Data reports Visualization** with charts that makes results easy to read
+- **Command-line tools** in Python that automate everyday tasks
+- **Automated Excel data cleaning**: Python pipelines that turn messy spreadsheets (like order books) into clean, reliable data
+- **Interactive dashboards**: Streamlit apps to filter, explore, and track business data in real time
+- **Web and API integrations** using JavaScript and HTML
+- **Data reports and visualizations** with charts that make results easy to read
 - **Database-connected solutions** that pull, clean, and analyze data
 
 ## Tech Stack
@@ -12,8 +14,10 @@
 |---|---|
 | Languages | Python, JavaScript, HTML, SQL |
 | Data analysis | Pandas |
+| Dashboards | Streamlit |
+| Excel automation | Python, Pandas, Openpyxl |
 | Visualisation | Matplotlib |
-| Web & APIs | JavaScript, HTML, Streamlit |
+| Web & APIs | JavaScript, HTML |
 | Databases | SQL |
 
 
