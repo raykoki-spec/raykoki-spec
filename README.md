@@ -1,6 +1,5 @@
 ## Ray Koki | Data analyst
 
-## About Me
 I help business owners understand their data by turning **messy Excel files** and **databases** into **clean reports, interactive dashboards, and actionable findings.**
 
 ## What I build
