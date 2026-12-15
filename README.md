@@ -2,7 +2,7 @@
 
 ## What I build
 
-- **Command-line tools** in Python that automate everyday tasks
+- **Command-line tools** in Python that automate repetitive tasks
 - **Automated Excel data cleaning**: Python pipelines that turn messy spreadsheets (like order books) into clean, reliable data
 - **Interactive dashboards**: Streamlit apps to filter, explore, and track business data in real time
 - **Web and API integrations** using JavaScript and HTML
