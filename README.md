@@ -23,6 +23,7 @@
 
 ## Key projects
 
+- https://ray-fullanalysisandpresentationwholesalesupply-app.streamlit.app/ : Customer-churn analysis dashboard for a Kenyan wholesale distributor.
 - https://ray-autoshopinventorydashboard-app.streamlit.app/ : Inventory dashboard for auto-spare shop.
 - https://github.com/raykoki-spec/travel_abroad_clt : Command- line tool for fetching weather and currency exchange of destination city by those travelling abroad.
 - https://github.com/raykoki-spec/country_info_web_page : Responsive web page that calls country info API for information about specific country.
